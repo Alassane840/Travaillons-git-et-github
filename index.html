@@ -1,10 +1,13 @@
 
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Katimdev & Alassanedev | Portfolio</title>
+
+    <title>DEVTEAM | Katimdev & Alassanedev</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -13,353 +16,423 @@
     <!-- NAVIGATION -->
     <header>
         <nav class="navbar">
+
             <a href="#accueil" class="logo">
-                <span>&lt;/&gt;</span> Dev<span class="blue">Team</span>
+                &lt;/&gt; DEV<span>TEAM</span>
+                <small>KATIMDEV & ALASSANEDEV</small>
             </a>
+
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">☰</label>
 
             <ul class="nav-links">
                 <li><a href="#accueil">Accueil</a></li>
                 <li><a href="#apropos">À propos</a></li>
                 <li><a href="#competences">Compétences</a></li>
-                <li><a href="#projets">Réalisations</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#nuit">Nuit de Dev</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
-            <a href="#contact" class="btn-nav">Nous contacter</a>
+            <a href="#nuit" class="btn-nav">Participer</a>
+
         </nav>
     </header>
 
-    <!-- ACCUEIL -->
+
+    <!-- SECTION ACCUEIL -->
     <section class="hero" id="accueil">
-        <div class="hero-content">
-            <span class="tag">DÉVELOPPEURS WEB • SÉNÉGAL</span>
+
+        <div class="hero-text">
+
+            <span class="subtitle">DÉVELOPPEMENT WEB • SÉNÉGAL</span>
 
             <h1>
-                Katimdev &<br>
-                <span>Alassanedev</span>
+                DEVTEAM —
+                <br>
+                KATIMDEV &
+                <span>ALASSANEDEV</span>
             </h1>
 
             <h2>Un même projet, une grande vision !</h2>
 
             <p>
-                Nous sommes deux développeurs web passionnés par la création
-                de sites modernes, de solutions numériques et d'expériences
-                digitales innovantes.
+                Deux développeurs passionnés par le numérique,
+                ensemble pour créer, innover et bâtir un avenir digital.
             </p>
 
             <div class="hero-buttons">
-                <a href="#projets" class="btn-primary">
-                    Découvrir nos projets
+
+                <a href="#projets" class="btn-green">
+                    Découvrir nos projets →
                 </a>
 
-                <a href="#contact" class="btn-outline">
-                    Nous contacter
+                <a href="#nuit" class="btn-transparent">
+                    Nuit de Dev
                 </a>
+
             </div>
 
-            <div class="tools">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
+            <div class="hero-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
                 <span>Bootstrap</span>
                 <span>Python</span>
+                <span>JavaScript</span>
                 <span>PHP</span>
             </div>
+
         </div>
 
-        <div class="hero-card">
-            <div class="code-header">
-                <span></span>
-                <span></span>
-                <span></span>
-                <p>team-project.js</p>
+
+        <div class="hero-images">
+
+            <div class="developer-photo">
+                <img src="assets/alassane.jpg" alt="Alassanedev">
+
+                <div class="photo-info">
+                    <h3>Alassanedev</h3>
+                    <p>Développeur Web</p>
+                    <p>☎ 71 142 62 43</p>
+                    <p>✉ Alassanedjigo63@gmail.com</p>
+                    <p>📍 Pikine</p>
+                </div>
             </div>
 
-            <div class="code-content">
-                <p><span class="purple">const</span> team = {</p>
-                <p class="indent">developers: [</p>
-                <p class="indent2">"Katimdev",</p>
-                <p class="indent2">"Alassanedev"</p>
-                <p class="indent">],</p>
-                <p class="indent">mission: <span class="green">
-                    "Créer et innover"
-                </span>,</p>
-                <p class="indent">collaboration: <span class="orange">
-                    true
-                </span></p>
-                <p>};</p>
+            <div class="developer-photo">
+                <img src="assets/katimdev.jpg" alt="Katimdev">
+
+                <div class="photo-info">
+                    <h3>Katimdev</h3>
+                    <p>Développeur Web</p>
+                    <p>☎ 77 528 20 57</p>
+                    <p>✉ Katimdev@gmail.com</p>
+                    <p>📍 HLM GM</p>
+                </div>
             </div>
 
-            <div class="github-label">
-                <span>Git</span>
-                <span>GitHub</span>
-                <span>Collaboration</span>
-            </div>
         </div>
+
+
+        <div class="night-card">
+
+            <span class="moon">☾</span>
+
+            <h2>NUIT DE <span>DEV</span></h2>
+
+            <p>Coder • Collaborer • Innover</p>
+
+            <div class="night-details">
+                <p>📅 Date : À confirmer</p>
+                <p>📍 Lieu : À confirmer</p>
+            </div>
+
+            <a href="#nuit" class="btn-green">
+                Participer maintenant →
+            </a>
+
+        </div>
+
     </section>
+
+
+    <!-- BARRE TECHNOLOGIES -->
+    <section class="technology-bar">
+
+        <span>🌐 Développement Web</span>
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>Bootstrap</span>
+        <span>Python</span>
+        <span>JavaScript</span>
+        <span>PHP</span>
+        <span>Git</span>
+        <span>GitHub</span>
+
+    </section>
+
 
     <!-- A PROPOS -->
     <section class="about section" id="apropos">
 
-        <div class="section-title">
-            <span>QUI SOMMES-NOUS ?</span>
-            <h2>À propos de notre équipe</h2>
-            <p>Deux développeurs, une vision commune.</p>
+        <div class="about-text">
+
+            <span class="section-label">NOTRE ÉQUIPE</span>
+
+            <h2>À propos de nous</h2>
+
+            <p>
+                <strong>DEVTEAM</strong> est une équipe de deux
+                développeurs (Katimdev & Alassanedev) unis par la
+                passion du code et de l'innovation.
+                Nous mettons nos compétences au service de vos idées.
+            </p>
+
+            <a href="#contact" class="btn-green">
+                En savoir plus →
+            </a>
+
         </div>
 
-        <div class="profiles">
+        <div class="about-image">
+            <div class="computer-icon">💻</div>
+            <h3>Créativité & Innovation</h3>
+            <p>Construisons ensemble des solutions numériques.</p>
+        </div>
 
-            <div class="profile-card">
-                <div class="profile-icon">A</div>
-                <h3>Alassanedev</h3>
-                <span class="job">Développeur Web</span>
 
-                <p>
-                    Passionné par le développement web, je participe
-                    à la conception et à la réalisation de projets
-                    numériques modernes.
-                </p>
+        <!-- REALISATIONS -->
+        <div class="projects" id="projets">
 
-                <div class="profile-info">
-                    <p><strong>Localisation :</strong> Pikine, Sénégal</p>
-                    <p><strong>Téléphone :</strong>
-                        <a href="tel:+221711426243">71 142 62 43</a>
-                    </p>
-                    <p><strong>Email :</strong>
-                        <a href="mailto:Alassanedjigo63@gmail.com">
-                            Alassanedjigo63@gmail.com
+            <span class="section-label">NOTRE TRAVAIL</span>
+
+            <h2>Nos Réalisations</h2>
+
+            <div class="project-grid">
+
+                <div class="project-card project-blue">
+
+                    <div class="project-image">
+                        <span>🌐</span>
+                    </div>
+
+                    <div class="project-info">
+                        <h3>Katimdev.com</h3>
+                        <p>Site professionnel moderne</p>
+
+                        <a href="https://katimdev.com"
+                           target="_blank">
+                            Voir le site →
                         </a>
-                    </p>
+                    </div>
+
                 </div>
-            </div>
 
-            <div class="profile-card">
-                <div class="profile-icon">K</div>
-                <h3>Katimdev</h3>
-                <span class="job">Développeur Web</span>
 
-                <p>
-                    Passionné par les technologies numériques et
-                    la création de solutions web adaptées aux
-                    besoins des utilisateurs.
-                </p>
+                <div class="project-card project-orange">
 
-                <div class="profile-info">
-                    <p><strong>Localisation :</strong> HLM GM, Sénégal</p>
-                    <p><strong>Téléphone :</strong>
-                        <a href="tel:+221775282057">77 528 20 57</a>
-                    </p>
-                    <p><strong>Email :</strong>
-                        <a href="mailto:Katimdev@gmail.com">
-                            Katimdev@gmail.com
+                    <div class="project-image">
+                        <span>🧒</span>
+                    </div>
+
+                    <div class="project-info">
+                        <h3>SoumayaKids.com</h3>
+                        <p>Site éducatif enfants</p>
+
+                        <a href="https://soumayakids.com"
+                           target="_blank">
+                            Voir le site →
                         </a>
-                    </p>
+                    </div>
+ 
                 </div>
+
+
+                <div class="project-card project-green">
+
+                    <div class="project-image">
+                        <span>🛒</span>
+                    </div>
+
+                    <div class="project-info">
+                        <h3>Storebywore.com</h3>
+                        <p>Boutique en ligne</p>
+
+                        <a href="https://storebywore.com"
+                           target="_blank">
+                            Voir le site →
+                        </a>
+                    </div>
+
+                </div>
+
             </div>
 
         </div>
+
+
+        <!-- COMPETENCES -->
+        <div class="skills" id="competences">
+
+            <span class="section-label">NOS TECHNOLOGIES</span>
+
+            <h2>Nos Compétences</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill">
+                    <div class="skill-logo html">5</div>
+                    <h3>HTML5</h3>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-logo css">3</div>
+                    <h3>CSS3</h3>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-logo bootstrap">B</div>
+                    <h3>Bootstrap</h3>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-logo python">Py</div>
+                    <h3>Python</h3>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-logo javascript">JS</div>
+                    <h3>JavaScript</h3>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-logo php">PHP</div>
+                    <h3>PHP</h3>
+                </div>
+
+            </div>
+
+        </div>
+
     </section>
 
-    <!-- COMPETENCES -->
-    <section class="skills section" id="competences">
-
-        <div class="section-title">
-            <span>NOS TECHNOLOGIES</span>
-            <h2>Nos compétences techniques</h2>
-            <p>Les technologies que nous utilisons pour développer.</p>
-        </div>
-
-        <div class="skills-grid">
-
-            <div class="skill-card">
-                <div class="skill-icon html">5</div>
-                <h3>HTML5</h3>
-                <p>Structure des pages web.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-icon css">3</div>
-                <h3>CSS3</h3>
-                <p>Design et mise en page.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-icon js">JS</div>
-                <h3>JavaScript</h3>
-                <p>Interactions et dynamisme.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-icon bootstrap">B</div>
-                <h3>Bootstrap</h3>
-                <p>Interfaces web responsives.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-icon python">Py</div>
-                <h3>Python</h3>
-                <p>Programmation et logique.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-icon php">PHP</div>
-                <h3>PHP</h3>
-                <p>Développement côté serveur.</p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- PROJETS -->
-    <section class="projects section" id="projets">
-
-        <div class="section-title">
-            <span>NOTRE TRAVAIL</span>
-            <h2>Nos réalisations</h2>
-            <p>Quelques projets associés à notre activité.</p>
-        </div>
-
-        <div class="projects-grid">
-
-            <div class="project-card">
-                <div class="project-visual visual-one">
-                    <span>01</span>
-                    <h3>Katimdev.com</h3>
-                </div>
-
-                <div class="project-info">
-                    <h3>Katimdev</h3>
-                    <p>Projet web de Katimdev.</p>
-                    <span class="project-tag">Développement Web</span>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-visual visual-two">
-                    <span>02</span>
-                    <h3>SoumayaKids.com</h3>
-                </div>
-
-                <div class="project-info">
-                    <h3>Soumaya Kids</h3>
-                    <p>Projet web Soumaya Kids.</p>
-                    <span class="project-tag">Projet numérique</span>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-visual visual-three">
-                    <span>03</span>
-                    <h3>StoreByWor.com</h3>
-                </div>
-
-                <div class="project-info">
-                    <h3>Store By Wor</h3>
-                    <p>Projet web Store By Wor.</p>
-                    <span class="project-tag">Projet web</span>
-                </div>
-            </div>
-
-        </div>
-    </section>
 
     <!-- GIT ET GITHUB -->
-    <section class="git-section section">
+    <section class="git-section">
 
-        <div class="git-content">
-            <span class="tag">TRAVAIL EN ÉQUIPE</span>
+        <div>
+            <span class="section-label">COLLABORATION</span>
 
             <h2>Coder, partager et construire ensemble.</h2>
 
             <p>
                 Nous utilisons Git et GitHub pour gérer les versions
-                de nos projets, partager notre code et faciliter
-                notre collaboration.
+                de nos projets, partager notre code et collaborer
+                efficacement.
             </p>
+        </div>
 
-            <div class="git-items">
-                <div>
-                    <h3>Git</h3>
-                    <p>Gestion des versions du code.</p>
-                </div>
-
-                <div>
-                    <h3>GitHub</h3>
-                    <p>Hébergement et collaboration.</p>
-                </div>
+        <div class="git-tools">
+            <div class="git-box">
+                <span>◆</span>
+                <h3>Git</h3>
+                <p>Gestion de versions</p>
             </div>
-        </div>
 
-        <div class="git-logo">
-            <div>Git <span>◆</span></div>
-            <div>GitHub <span>●</span></div>
-        </div>
-    </section>
-
-    <!-- FORMATION -->
-    <section class="formation section">
-
-        <div class="section-title">
-            <span>APPRENDRE ET PROGRESSER</span>
-            <h2>Notre centre de formation</h2>
-        </div>
-
-        <div class="formation-card">
-            <div class="formation-icon">BT</div>
-
-            <div>
-                <h3>BakeliTech</h3>
-                <p>
-                    Centre de formation associé à notre parcours
-                    d'apprentissage dans le domaine du numérique
-                    et du développement web.
-                </p>
+            <div class="git-box">
+                <span>●</span>
+                <h3>GitHub</h3>
+                <p>Collaboration</p>
             </div>
         </div>
 
     </section>
+
+
+    <!-- NUIT DE DEV -->
+    <section class="night-section" id="nuit">
+
+        <div class="night-banner">
+
+            <img src="assets/nuit-de-dev-hero.png"
+                 alt="Illustration Nuit de Dev">
+
+            <div class="night-text">
+                <span class="section-label">ÉVÉNEMENT DEVTEAM</span>
+
+                <h2>Nuit de <span>Dev</span></h2>
+
+                <p>Coder, apprendre et partager ensemble.</p>
+
+                <div class="event-info">
+                    <p>📅 Prochaine édition : À confirmer</p>
+                    <p>📍 Lieu : À confirmer</p>
+                </div>
+
+                <a href="https://wa.me/221775282057?text=Bonjour%20Katimdev%2C%20je%20souhaite%20participer%20%C3%A0%20la%20Nuit%20de%20Dev."
+                   target="_blank"
+                   class="btn-green">
+                    ☎ Je m'inscris sur WhatsApp
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
 
     <!-- CONTACT -->
     <section class="contact section" id="contact">
 
-        <div class="section-title">
-            <span>RESTONS EN CONTACT</span>
-            <h2>Parlons de votre projet</h2>
-            <p>Vous avez un projet web ? Contactez notre équipe.</p>
+        <div class="contact-heading">
+            <span class="section-label">CONTACT</span>
+            <h2>Contactez-nous</h2>
+            <p>Une question ? Un projet ? Écrivez-nous !</p>
         </div>
+
 
         <div class="contact-grid">
 
             <div class="contact-card">
+
                 <h3>Alassanedev</h3>
-                <p>Pikine, Sénégal</p>
-                <p>71 142 62 43</p>
-                <a href="mailto:Alassanedjigo63@gmail.com">
-                    Alassanedjigo63@gmail.com
+
+                <p>☎ 71 142 62 43</p>
+
+                <p>✉ Alassanedjigo63@gmail.com</p>
+
+                <p>📍 Pikine</p>
+
+                <a href="https://wa.me/221711426243"
+                   target="_blank">
+                    Contacter Alassane →
                 </a>
+
             </div>
 
+
             <div class="contact-card">
+
                 <h3>Katimdev</h3>
-                <p>HLM GM, Sénégal</p>
-                <p>77 528 20 57</p>
-                <a href="mailto:Katimdev@gmail.com">
-                    Katimdev@gmail.com
+
+                <p>☎ 77 528 20 57</p>
+
+                <p>✉ Katimdev@gmail.com</p>
+
+                <p>📍 HLM GM</p>
+
+                <a href="https://wa.me/221775282057"
+                   target="_blank">
+                    Contacter Katimdev →
                 </a>
+
             </div>
 
         </div>
+
     </section>
+
 
     <!-- FOOTER -->
     <footer>
-        <a href="#accueil" class="logo">
-            &lt;/&gt; Dev<span class="blue">Team</span>
+
+        <a href="#accueil" class="footer-logo">
+            &lt;/&gt; DEVTEAM
         </a>
 
-        <p>Katimdev & Alassanedev © 2026</p>
-
         <p>Ensemble, on va plus loin !</p>
+
+        <p>
+            © 2026 DEVTEAM — Katimdev & Alassanedev.
+            Tous droits réservés.
+        </p>
+
+        <div class="social-links">
+            <a href="#contact">GitHub</a>
+            <a href="#contact">LinkedIn</a>
+        </div>
+
     </footer>
 
 </body>
